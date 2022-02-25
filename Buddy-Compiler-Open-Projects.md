@@ -7,7 +7,7 @@
 
 - **Expected outcomes**: A new operator implemention for each dialect
 
-- **Skills required**:  Mastery experience coding in C/C++, basic understanding of deep learning inference engines
+- **Skills required**:  Mastery experience coding in C/C++, basic domain knowledge
 
 - **Possible mentors**: Hongbin Zhang
 
