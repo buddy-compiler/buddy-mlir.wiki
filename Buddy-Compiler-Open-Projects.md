@@ -1,33 +1,63 @@
 # Buddy Compiler Open Projects
 
-## 1. Domain-specific Compiler
+Currently, we provide 4 open projects in the following two directions.
 
-- **Description**: There are 3 domain-specific MLIR dialect in buddy compiler that we want to introduce new operators: Image Processing, Audio Signal Processing and Point Cloud. Participants can choose 1~2 dialect to contribute.
+## Domain-specific Compiler
 
+- **Description**
 
-- **Expected outcomes**: A new operator implemention for each dialect
+We want to introduce the following 3 domain-specific MLIR dialects in the buddy compiler: Digital Image Processing (DIP), Audio Signal Processing (ASP), and Point Cloud (PC). Participants can choose 1~2 operations in a specific dialect to contribute. The projects in this direction have a similar workflow.
 
-- **Skills required**:  Mastery experience coding in C/C++, basic domain knowledge
+(1) Data Structure Definition: Participants should add domain-specific data structure to interoperate with MLIR memory reference C/C++ data structure. For example, the MemRef constructor takes OpenCV Mat data structure (see [here](https://github.com/buddy-compiler/buddy-benchmark/blob/main/include/Utils/Container.h#L43) for more details).
+
+(2) Operation Implementation: Participants should define the chosen operations in the specific dialect and implement the lowering pass of the operation.
+
+(3) Evaluation: Participants should register a new case in buddy benchmark and evaluate the end-to-end cases against the SOTA work in the specific domain. For example, we compare the Buddy Corr2D and OpenCV Filter2D in our benchmark framework (see [here](https://github.com/buddy-compiler/buddy-benchmark/tree/main/benchmarks/ImageProcessing) for more details).
+
+### Project 1: Adding Morphological Transformations Operations in DIP Dialect.
+
+There are 7 morphological operations that can be implemented for this project: Erosion, Dilation, Opening, Closing, Morphological Gradient, Top Hat, and Black Hat. 
+
+- **Expected outcomes**: 1～2 morphological transformations operations and lowering passes.
+- **Skills required**:  Mastery experience coding in C/C++, basic understanding of MLIR, basic domain knowledge
+- **Possible mentors**: Hongbin Zhang, Prathamesh Tagore
+- **Duration**: 175 hours for each operation
+- **Difficulty rating**: Hard
+
+### Project 2: Adding Noise Suppression Operation in ASP Dialect.
+
+Participants should add noise suppression operation and related end-to-end support for the noise suppression cases.
+
+- **Expected outcomes**: noise suppression operations and lowering passe.
+- **Skills required**:  Mastery experience coding in C/C++, basic understanding of MLIR, basic domain knowledge
+- **Possible mentors**: Hongbin Zhang
+- **Duration**: 175 hours for each operation
+- **Difficulty rating**: Hard
+
+### Project 3: Adding Convolution Operation in PC Dialect.
+
+Participants should add point cloud specific convolution operation and related end-to-end support.
+
+- **Expected outcomes**: point cloud specific convolution operation and lowering pass.
+
+- **Skills required**:  Mastery experience coding in C/C++, basic understanding of MLIR, basic domain knowledge
 
 - **Possible mentors**: Hongbin Zhang
 
-- **Duration**: 175 hours for each operator (dialect)
+- **Duration**: 175 hours for each operation
 
 - **Difficulty rating**: Hard
 
 
-## 2. Performance Optimization on vectorization
+## Performance Optimization on Vectorization
 
-- **Description**: Optimizing existing convolution and GEMM operators using vectorization. You can refer to the algorithm on [OpenCV](https://github.com/opencv/opencv/blob/4.x/modules/dnn/src/layers/layers_common.simd.hpp).
+### Project 4: Vectorizing Convolution or GEMM Operations.
 
-- **Expected outcomes**: A vectorized convolution or a vectorized GEMM operator.
-
-- **Skills required**: Good C++ coding skills, basic understanding of vectorization.
-
-- **Possible mentors**: Liutong Han and Hongbin Zhang
-
+- **Description**: Optimizing existing convolution and GEMM operations using vectorization. You can refer to the algorithm on [OpenCV](https://github.com/opencv/opencv/blob/4.x/modules/dnn/src/layers/layers_common.simd.hpp).
+- **Expected outcomes**: A vectorized convolution or a vectorized GEMM operation.
+- **Skills required**: Good C++ coding skills, basic understanding of MLIR and vectorization.
+- **Possible mentors**: Liutong Han, Hongbin Zhang
 - **Duration**: 175 hours for each operator (convolution/GEMM), 350 hours for both
-
 - **Difficulty rating**: Hard
 
 
