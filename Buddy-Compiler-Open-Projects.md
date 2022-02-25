@@ -1,22 +1,33 @@
 # Buddy Compiler Open Projects
 
-## Domain-specific Compiler
+## 1. Domain-specific Compiler
 
-- Backpropagation code generation for machine learning / deep learning field.
-- Domain-specific MLIR dialect and lowering passes.
-    - Digital Image Processing
-    - Digital Audio Signal Processing
-    - Point Cloud
+- **Description**: There are 3 domain-specific MLIR dialect in buddy compiler that we want to introduce new operators: Image Processing, Audio Signal Processing and Point Cloud. Participants can choose 1~2 dialect to contribute.
 
-## Performance Optimization
 
-- Operation vectorization
-- Operation parallel execution
+- **expected outcomes**: A new operator implemention for each dialect
 
-## Infrastructure
+- **skills required**:  Mastery experience coding in C/C++, basic understanding of deep learning inference engines
 
-- Benchmark framework
-- Auto-tuner framework
+- **possible mentors**: Hongbin Zhang
 
+- **Duration**: 175 hours for each operator (dialect)
+
+- **difficulty rating**: Hard
+
+
+## 2. Performance Optimization on vectorization
+
+- **Description**: Optimizing existing convolution and GEMM operators using vectorization. 
+
+- **expected outcomes**: A vectorized convolution or a vectorized GEMM operator.
+
+- **skills required**: good C++ coding skills, basic understanding of vectorization.
+
+- **possible mentors**: Liutong Han and Hongbin Zhang
+
+- **Duration**: 175 hours
+
+- **difficulty rating**: Hard
 
 
