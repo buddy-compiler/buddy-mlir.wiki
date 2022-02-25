@@ -26,7 +26,7 @@
 
 - **possible mentors**: Liutong Han and Hongbin Zhang
 
-- **Duration**: 175 hours
+- **Duration**: 175 hours for each operator (convolution/GEMM), 350 hours for both
 
 - **difficulty rating**: Hard
 
