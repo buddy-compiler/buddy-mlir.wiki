@@ -49,7 +49,7 @@ Participants should add point cloud specific convolution operation and related e
 - **Difficulty rating**: Hard
 
 
-## Performance Optimization on Vectorization
+## Performance Optimization using Vectorization
 
 ### Project 4: Vectorizing Convolution or GEMM Operations.
 
